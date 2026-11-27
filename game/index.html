@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turkey Trot: Thanksgiving Escape</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #2b1a0e;
+    min-height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: sans-serif;
+  }
+  #wrap {
+    text-align: center;
+    padding: 12px;
+  }
+  canvas {
+    display: block;
+    width: 960px;
+    max-width: 96vw;
+    height: auto;
+    background: #f7b267;
+    border: 4px solid #7a4a21;
+    border-radius: 12px;
+  }
+  p {
+    color: #f4e3c2;
+    font-size: 14px;
+    margin: 10px 0 0;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="540"></canvas>
+  <p>Space lompat &middot; Bawah menunduk &middot; P jeda &middot; M suara &middot; R mulai lagi</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
